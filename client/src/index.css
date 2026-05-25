@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;       /* Warm white #FAF9F7 */
+    --foreground: 60 3% 7%;         /* Near-black #111110 */
+
+    --muted: 40 14% 95%;            /* Off-white #F5F3EF */
+    --muted-foreground: 45 3% 42%;  /* Warm gray #6B6A66 */
+
+    --popover: 40 20% 97%;
+    --popover-foreground: 60 3% 7%;
+
+    --card: 40 14% 95%;
+    --card-foreground: 60 3% 7%;
+
+    --border: 40 10% 88%;
+    --input: 40 10% 88%;
+
+    --primary: 80 15% 40%;          /* Muted sage/olive */
+    --primary-foreground: 40 20% 97%;
+
+    --secondary: 40 14% 95%;
+    --secondary-foreground: 60 3% 7%;
+
+    --accent: 80 15% 40%;
+    --accent-foreground: 40 20% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --ring: 80 15% 40%;
+    --radius: 0.125rem;             /* 2px — editorial minimal */
+
+    --sidebar-background: 40 20% 97%;
+    --sidebar-foreground: 60 3% 7%;
+    --sidebar-primary: 80 15% 40%;
+    --sidebar-primary-foreground: 40 20% 97%;
+    --sidebar-accent: 40 14% 95%;
+    --sidebar-accent-foreground: 60 3% 7%;
+    --sidebar-border: 40 10% 88%;
+    --sidebar-ring: 80 15% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* ── Print / PDF styles ── */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html { width: 8.5in; height: 11in; }
+
+  body {
+    width: 8.5in;
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: 'Inter', sans-serif !important;
+  }
+
+  nav { display: none !important; }
+
+  .resume-print-root {
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: unset !important;
+    width: 8.5in;
+  }
+
+  .resume-print-wrapper {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .resume-card {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    opacity: 1 !important;
+    transform-origin: top left;
+    zoom: 0.68;
+    width: calc(8.5in / 0.68) !important;
+  }
+
+  .resume-header-print {
+    background: #111827 !important;
+    color: white !important;
+  }
+
+  .resume-header-print * { color: inherit !important; }
+
+  section, .resume-entry {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}
