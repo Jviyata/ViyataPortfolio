@@ -15,7 +15,7 @@ const galleryImages = [
   },
   {
     id: 2,
-    src: "/attached_assets/Screenshot 2025-05-30 at 1.29.07 PM.png",
+    src: "/attached_assets/Screenshot_2025-05-30_at_1.29.07_PM.png",
     alt: "RoomSync Application Branding",
     category: "Digital Design",
     title: "RoomSync Branding"

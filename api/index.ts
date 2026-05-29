@@ -10,12 +10,6 @@ const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
-// Serve attached_assets as static (images, audio, etc.)
-app.use(
-  "/attached_assets",
-  express.static(path.join(__dirname, "../attached_assets"))
-);
-
 // Register all API routes
 await registerRoutes(app);
 

@@ -75,7 +75,7 @@ export default function ProjectDetail() {
       {/* Audio element for presentation */}
       <audio 
         ref={audioRef}
-        src="/attached_assets/final ad_1750294027437.mp3"
+        src="/attached_assets/final_ad_1750294027437.mp3"
         preload="metadata"
       />
       {/* Navigation */}
