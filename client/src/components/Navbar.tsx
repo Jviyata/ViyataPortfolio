@@ -37,12 +37,11 @@ export default function Navbar() {
       >
         <div className="max-w-[1280px] mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
           <Link href="/">
-            <span
-              className="font-serif text-lg font-bold tracking-tight text-[#111110] cursor-pointer select-none"
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            >
-              Viyata Ruta
-            </span>
+            <img
+              src="/logo.png"
+              alt="Viyata Ruta"
+              className="h-8 w-auto cursor-pointer select-none"
+            />
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
